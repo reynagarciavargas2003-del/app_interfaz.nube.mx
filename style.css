@@ -1,0 +1,129 @@
+/* ===== Estilos globales ===== */
+body {
+    font-family: Arial, sans-serif;
+    background: url("https://images.unsplash.com/photo-1501785888041-af3ef285b470") no-repeat center center;
+    background-size: cover;           /* Cubre toda la pantalla */
+    background-attachment: fixed;     /* Fondo fijo en escritorio */
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* Filtros de mejora visual */
+    filter: brightness(1.1) contrast(1.05) saturate(1.1);
+}
+
+/* Adaptación para móviles */
+@media (max-width: 768px) {
+    body {
+        background-attachment: scroll;
+        background-position: center top;
+    }
+}
+
+/* ===== Contenedor principal ===== */
+.container {
+    background-color: rgba(42, 40, 40, 0.65);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    width: 90%;
+    max-width: 400px;
+    backdrop-filter: blur(6px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* ===== Títulos ===== */
+h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 28px;
+    color: #f4f4f4;
+    text-align: center;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    color: #f4f4f4;
+    text-align: center;
+    letter-spacing: 1px;
+    margin-top: 15px;
+}
+
+/* ===== Formulario ===== */
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #33333355;
+    border-radius: 5px;
+    outline: none;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+button {
+    width: 50%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #2727d882;
+    color: #edeef0f1;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: #2b65bb60;
+    color: #0000006b;
+}
+
+/* ===== Contenedor de mensajes ===== */
+.mensajes-container {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 20px;
+    border-radius: 15px;
+    max-height: 300px;
+    width: 100%;
+    overflow-y: auto;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Lista de mensajes */
+.mensajes-container ul {
+    padding: 0;
+    margin: 0;
+    width: 100%;
+}
+
+/* Cada mensaje individual */
+.mensajes-container li {
+    background-color: rgba(25, 25, 30, 0.9);
+    margin: 8px 0;
+    padding: 12px;
+    border-radius: 10px;
+    color: #f0f2f0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+/* Hover de cada mensaje */
+.mensajes-container li:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.5);
+    background-color: rgba(30, 30, 40, 0.95);
+}

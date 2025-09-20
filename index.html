@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Adaptable a móviles -->
+    <title>Registro de Mensajes</title>
+    
+    <!-- Fuente moderna -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap" rel="stylesheet">
+    
+    <!-- CSS principal -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Imagen opcional arriba del título -->
+        <!-- <img src="imagenes/uml.png" alt="UML" class="uml-icon"> -->
+
+        <h1>Registro de Mensajes</h1>
+
+        <!-- Formulario -->
+        <form id="formulario">
+            <input type="text" id="dato" placeholder="Escribe tu mensaje..." required>
+            <button type="submit">Guardar</button>
+        </form>
+
+        <!-- Mensajes guardados -->
+        <h2>Mensajes:</h2>
+        <div class="mensajes-container">
+            <ul id="lista"></ul>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
+
